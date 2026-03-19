@@ -106,32 +106,6 @@ Proxmox, VMware, VirtualBox, Git, Jira, Jira Assets Inventory, Visio
 
 ---
 
-## Professional Focus
-
-I add the most value in areas such as:
-- embedded QA and system validation;
-- firmware/image startup verification;
-- diagnostics at the boundary of hardware and software;
-- test automation for repeated validation scenarios;
-- API and integration testing for device ecosystems;
-- CI support for test stages;
-- observability, logging, and metrics collection in lab environments.
-
----
-
-## Strengths
-
-- Systems thinking
-- Strong understanding of embedded environments
-- Practical troubleshooting mindset
-- Ability to work across hardware and software boundaries
-- Focus on reliability and reproducibility
-- Clear technical communication
-- Experience organizing validation activities and test workflows
-- Comfortable in both hands-on testing and coordination roles
-
----
-
 ## Selected Background Highlights
 
 ### Intelligent Security Systems — Embedded Systems Test Engineer
@@ -147,7 +121,7 @@ I add the most value in areas such as:
 - Wrote Bash/Python helper scripts for automation
 - Configured **Grafana/Prometheus** metrics
 
-### JSC “Radio Plant named after A.S. Popov” — Lead Software Engineering Group Engineer
+### Lead Software Engineering Group Engineer
 - Organized testing, debugging, and software support activities
 - Coordinated acceptance, periodic, and other validation programs for technical systems and hardware/software platforms
 - Prepared supporting documentation for validation activities
@@ -156,7 +130,7 @@ I add the most value in areas such as:
 - Conducted technical reviews of promising technical solutions and hardware/software systems
 - Implemented software for interaction with a transmitting controller using **Tkinter**
 
-### NPC Elvis — Head of Testing Department for Software and Hardware Systems
+### Elvees — Head of Testing Department for Software and Hardware Systems
 - Managed testing of firmware images and startup scenarios
 - Prepared test reports, instructions, presentations, and internal training materials
 - Tested web interfaces and REST APIs
@@ -182,7 +156,7 @@ I add the most value in areas such as:
 - Created stand and lab schematics in **Visio**
 - Collected metrics from devices with **Prometheus/Grafana**
 
-### NPC Elvis — Test Engineer
+### Elvees — Test Engineer
 - Tested hardware devices and platform functionality
 - Prepared test reports and instructions
 - Validated UI behavior in devices
@@ -209,48 +183,3 @@ I add the most value in areas such as:
 
 **English level:** sufficient for reading technical documentation, manuals, driver/software references, writing commits, and handling basic technical communication.
 
----
-
-## Short GitHub Bio
-
-```md
-QA Engineer | Embedded Systems | HW/SW Integration | Linux | API | Test Automation
-
-Focused on embedded QA, firmware/image validation, Linux-based devices,
-hardware/software integration, CI for testing, diagnostics, and test automation.
-```
-
----
-
-## One-Line Positioning Options
-
-- **QA HW / Embedded Systems Engineer**
-- **Embedded QA Engineer | Hardware/Software Integration | Linux | Test Automation**
-- **Senior QA Engineer | Embedded Systems | Linux | Hardware/Software Validation**
-
----
-
-## Suggested GitHub Repository Ideas
-
-To make the profile stronger, it would be useful to add repositories such as:
-
-1. **embedded-test-scripts**  
-   Bash/Python scripts for smoke, sanity, and regression checks on embedded devices
-
-2. **api-test-collections**  
-   API validation examples, request collections, and test scenarios
-
-3. **ci-for-qa**  
-   Example GitLab CI pipelines for running tests in Dockerized environments
-
-4. **linux-device-diagnostics**  
-   Scripts for boot checks, log collection, and embedded Linux diagnostics
-
-5. **qa-doc-templates**  
-   Templates for bug reports, validation protocols, checklists, and test plans
-
----
-
-## Final Positioning
-
-**QA Engineer / Test Engineer — Embedded Systems, Hardware/Software Integration, Linux Devices, API Testing, Test Automation**
